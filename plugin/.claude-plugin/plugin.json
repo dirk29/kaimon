@@ -1,7 +1,7 @@
 {
   "name": "kaimon",
   "displayName": "kaimon",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Ask what your AI coding agents actually changed on this Linux machine, answered from kaimon's kernel-level record of file changes. Requires the free kaimon daemon.",
   "author": {
     "name": "kaimon LLC",
@@ -18,7 +18,7 @@
     "ebpf",
     "linux"
   ],
-  "documentationUrl": "https://github.com/dirk29/kaimon/blob/main/plugin/README.md",
+  "documentationUrl": "https://github.com/dirk29/kaimon/tree/main/plugin",
   "supportUrl": "https://github.com/dirk29/kaimon/issues",
   "privacyPolicyUrl": "https://kaimon.co/privacy.html",
   "termsOfServiceUrl": "https://kaimon.co/terms.html"

@@ -16,7 +16,3 @@ free and 100% local, with no signup. Installation instructions are on
 Two read-only commands, `command -v kaimon` and `kaimon aim report`, and `jq` to filter the JSON
 report. It writes nothing, stores nothing and sends nothing anywhere itself. Your agent passes what
 it reads to its model provider, like any other file it reads.
-
-## License
-
-[Apache License 2.0](LICENSE).

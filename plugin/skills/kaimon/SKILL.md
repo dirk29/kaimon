@@ -1,6 +1,6 @@
 ---
 name: kaimon
-description: Answers what AI coding agents actually changed on this Linux machine, from kaimon's kernel-level record of file changes. Use when the user asks what an agent (Claude Code, Codex, Copilot, Cursor, Cline, Antigravity and others) changed, created, deleted or touched; whether an agent wrote to credentials, SSH keys, shell profiles, git history, CI or its own configuration; or what changed outside the repository, in a recent time window or on a given day.
+description: Answers what AI coding agents actually changed on this Linux machine, from kaimon's kernel-level record of file changes. Use when the user asks what an agent (Claude Code, Codex, Copilot, Cursor, Cline, Antigravity and others) changed, created, deleted or touched; whether an agent wrote to credentials, SSH keys, shell profiles, git history, CI or its own configuration; or what changed outside the project, in a recent time window or on a given day.
 ---
 
 # kaimon: what your agents changed
@@ -14,7 +14,7 @@ anywhere.
 
 Run `command -v kaimon`. If it prints nothing, stop and tell the user that kaimon is not set up on
 this machine. kaimon runs on Linux (desktop, Remote-SSH or WSL 2), is free and 100% local; how to
-get it is on the kaimon website, this plugin's homepage, and in the kaimon VS Code extension.
+get it is on the kaimon website and in the kaimon VS Code extension.
 Setting it up needs root, so the user does it, not you. Never answer from memory or from your own
 transcript instead of the record.
 
@@ -68,7 +68,7 @@ Agent names are lowercase: `claude`, `codex`, `copilot`, `cursor`, `antigravity`
 - Packages, CI, infrastructure: `PACKAGE_MOD`, `PROJECT_EDIT`, `TRUST_CHANGE`, `CI_CHANGE`, `INFRA_DEPLOY`, `INFRA_DESTROY`
 
 Every row carries `risk_description`, one sentence on what its category means. For "outside the
-repo", compare each `file` with the root of the current repository.
+repo", compare each `file` with the root of the current project.
 
 ## 5. Answer
 
