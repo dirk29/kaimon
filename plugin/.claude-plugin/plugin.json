@@ -1,0 +1,25 @@
+{
+  "name": "kaimon",
+  "displayName": "kaimon",
+  "version": "1.0.1",
+  "description": "Ask what your AI coding agents actually changed on this Linux machine, answered from kaimon's kernel-level record of file changes. Requires the free kaimon daemon.",
+  "author": {
+    "name": "kaimon LLC",
+    "url": "https://kaimon.co"
+  },
+  "homepage": "https://kaimon.co/?utm_campaign=claude_plugin",
+  "repository": "https://github.com/dirk29/kaimon",
+  "license": "Apache-2.0",
+  "keywords": [
+    "security",
+    "audit",
+    "forensics",
+    "ai-agents",
+    "ebpf",
+    "linux"
+  ],
+  "documentationUrl": "https://github.com/dirk29/kaimon/blob/main/plugin/README.md",
+  "supportUrl": "https://github.com/dirk29/kaimon/issues",
+  "privacyPolicyUrl": "https://kaimon.co/privacy.html",
+  "termsOfServiceUrl": "https://kaimon.co/terms.html"
+}

@@ -119,6 +119,21 @@ kaimon aim report --since 1h | claude -p "What did my agents change in the last 
 
 kaimon sends nothing anywhere. Piping the report to a hosted AI sends it to that service.
 
+## Ask your agent
+
+The kaimon skill lets you ask your coding agent in plain words: "Did Claude change credential
+files in the last hour?", "What did Codex delete today?", "What did you change outside this
+repo?". The agent answers from kaimon's record, not from its own account of the session.
+
+```sh
+npx skills add dirk29/kaimon
+```
+
+The skill runs two read-only commands, `command -v kaimon` and `kaimon aim report`, and reads
+their JSON. It sends nothing anywhere itself; your agent passes what it reads to its model
+provider, like any other file it reads. It needs the kaimon daemon installed on the same Linux
+host.
+
 ## Settings
 
 | Setting | Default | |

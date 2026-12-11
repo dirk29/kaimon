@@ -13,3 +13,4 @@ sst-env.d.ts
 .github/**
 images/**
 samples/**
+plugin/**

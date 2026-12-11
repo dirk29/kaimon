@@ -14,14 +14,34 @@
     "vscode": "^1.90.0"
   },
   "categories": [
-    "Other"
+    "AI"
   ],
   "keywords": [
     "ai",
     "agent",
+    "ai agents",
+    "coding agent",
+    "claude",
+    "claude code",
+    "codex",
+    "copilot",
+    "cursor",
+    "cline",
+    "kilo code",
+    "opencode",
+    "antigravity",
+    "mcp",
     "security",
     "audit",
-    "ebpf"
+    "ebpf",
+    "linux",
+    "kernel",
+    "monitoring",
+    "agent monitor",
+    "file monitor",
+    "file integrity",
+    "integrity",
+    "observability"
   ],
   "extensionKind": [
     "workspace"
